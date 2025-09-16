@@ -1,0 +1,10 @@
+
+GET http://localhost:3000/messages/2 HTTP/1.1
+content-type: application/json
+
+{
+    "title": "Work message",
+    "content": "test test test",
+    "author": "Andrey"
+}
+
